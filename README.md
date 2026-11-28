@@ -1,69 +1,59 @@
-# Sanket Electronics Pvt. Ltd.
-## Practical Accounting & Inventory Management Using TallyPrime
+# Purchase Order Management – TallyPrime
 
-## 📌 Overview 
+## Overview
 
-This project demonstrates practical accounting and inventory management operations using **TallyPrime** for a fictional electronics trading company, Sanket Electronics Pvt. Ltd. The project simulates business accounting activities, covering transaction recording, taxation, inventory management, banking operations, adjustment entries and financial reporting. The main objective was to gain hands-on experience with TallyPrime and understand how accounting operations are managed in a business environment.
+This module demonstrates the practical purchase order management process using TallyPrime. The objective was to understand the complete purchase cycle, from placing an order with a supplier to receiving goods, recording purchases and making payments.
 
- ## 🏢 Business Challenge
+I practised the purchase workflow using a simulated electronics trading company, **Sanket Electronics Pvt. Ltd.**
 
-• Electronics trading businesses handle numerous daily transactions involving purchases, sales, inventory movements, customers, suppliers, taxation and banking activities.
+## Purchase Cycle Workflow
 
-• Managing these operations requires accurate accounting records, proper ledger classification, inventory tracking and reliable financial reporting.
+The following stages were practised:
 
-• This project was designed to simulate these business activities and apply accounting concepts through practical exercises in TallyPrime.
+1. **Purchase Order Creation**
+   - Created purchase orders for suppliers.
+   - Selected stock items, quantities and applicable rates.
+   - Recorded order details for tracking pending purchases.
 
-## 💡 Solution
+2. **Receipt Note**
+   - Recorded goods received from suppliers.
+   - Updated inventory quantities through the receipt process.
+   - Practised linking received goods with the relevant supplier and purchase order.
 
-• Using TallyPrime, I created and configured a fictional company and performed practical accounting and inventory management operations.
+3. **Rejections Out**
+   - Recorded goods returned to suppliers.
+   - Practised handling rejected stock and understanding its impact on inventory.
 
-• The project covers the complete accounting workflow, from recording business transactions to reviewing the Trial Balance, Trading Account, Profit & Loss Account and Balance Sheet.
+4. **Purchase Voucher**
+   - Recorded actual purchases against supplier accounts.
+   - Entered purchase values and applicable GST components.
+   - Practised Input CGST and Input SGST accounting.
 
-## ⭐ Key Features
+5. **Payment Voucher**
+   - Recorded payments made to suppliers through the bank account.
+   - Understood how supplier outstanding balances and bank balances are affected.
 
-### 1. Accounting & Ledger Management
 
-### 2. GST & TDS Accounting
+### Impact on Financial Statements
 
-### 3. Inventory Management
-
-### 4. Banking Operations
-
-### 5. Advanced Accounting Concepts
-
-### 6. Financial Reporting
-
-## 🖼️ Project Screenshots
+- **Balance Sheet:** Understanding the effect of inventory, input GST, bank balances and outstanding supplier payables.
+- **Trading Account:** Understanding how recorded purchases contribute to the calculation of gross profit.
+- **Profit & Loss Account:** Understanding how purchase-related figures flow into the final accounts through the trading result.
+- **Inventory Reports:** Tracking ordered, received, rejected and available stock quantities.
 
 ### Purchase Order
-<img src="https://github.com/Sanketnaik-467/Sanket-Electronics-TallyPrime-Accounting-Project/blob/8400a974e801482ef036a9eff2314cf2df13426b/Trial_Balance.png" alt="Image Description" width="600">
+<img src="https://github.com/Sanketnaik-467/Purchase-Order/blob/e009050bee50fc7572aaae92a2d85631f4d376ba/Purchase%20Order.png" alt="Image Description" width="600">
 
+## Key Learning Outcomes
 
-## 🛠️ Tools & Technologies
+- Understanding the complete purchase order workflow in TallyPrime.
+- Practical knowledge of Purchase Orders and Receipt Notes.
+- Handling rejected goods through Rejections Out.
+- Recording purchase transactions with GST.
+- Managing supplier accounts and outstanding payments.
+- Understanding the connection between inventory management and accounting.
+- Analysing the impact of purchase transactions on financial statements and final accounts.`
 
-•  **TallyPrime:** Accounting, taxation and inventory management.
+## Project Outcome
 
-• **Microsoft Excel:** Financial report handling and data presentation.
-
-•  **PDF:** Financial report documentation and sharing.
-
-## 🎯 Project Outcome
-
-This project strengthened my understanding of accounting principles and provided hands-on exposure to:
-
-• Recording and managing business transactions.
-
-•  Maintaining customer and supplier accounts.
-
-•  Applying GST and TDS accounting concepts.
-
-•  Managing inventory across multiple godowns.
-
-•  Performing bank reconciliation exercises.
-
-•  Recording adjustment entries.
-
-•  Preparing and interpreting financial statements.
-
-
-**Thank you for visiting my project!**
+This exercise provided hands-on experience in managing the purchase cycle in TallyPrime. It strengthened my understanding of supplier management, inventory movements, GST accounting, payment processing and the relationship between operational purchase transactions and financial statements.
